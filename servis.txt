@@ -1,0 +1,38 @@
+====== LOGNUTS SERVICE DATA ======
+
+---DONE---
+Nama        : fakhri
+No HP       : 08790
+Model Mobil : m4
+Merek Mobil : bmw
+Kendala     : mogok
+Montir      : robert
+Tanggal     : 16-Mar-2026
+-----------------------
+---DONE---
+Nama        : aleg
+No HP       : 08657
+Model Mobil : m4
+Merek Mobil : bmw
+Kendala     : mogok
+Montir      : alex
+Tanggal     : 15-Mar-2026
+-----------------------
+---DONE---
+Nama        : fakhri
+No HP       : 0877796
+Model Mobil : m3
+Merek Mobil : bmw
+Kendala     : rem blong
+Montir      : Suby
+Tanggal     : 15-Mar-2026
+-----------------------
+---DONE---
+Nama        : aleg
+No HP       : 0897769
+Model Mobil : hrv
+Merek Mobil : hond
+Kendala     : bocor
+Montir      : alex
+Tanggal     : 16-Mar-2026
+-----------------------
