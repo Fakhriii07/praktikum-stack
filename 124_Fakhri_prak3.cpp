@@ -439,7 +439,7 @@ void selesaikanService(){
         cout<<"Tidak ada servis\n"; return;
     }
     cout<<"====== Jobs Done ======\n";
-    string target = pilihMontir(); // Pemanggilan fungsi yang sudah diubah namanya
+    string target = pilihMontir();
     if(target == "Unknown") return;
 
     Service* scanner=headQueue;
